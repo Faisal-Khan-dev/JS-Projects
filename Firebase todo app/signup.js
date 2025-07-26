@@ -15,6 +15,16 @@ window.showPass = function (icon) {
 }
 };
 
+const authCheck = () => {
+  console.log("authCheck");
+  const uid = localStorage.getItem("uid");
+  console.log("uid", uid);
+  if(uid){
+    window.location.replace("./dashboard.html")
+  }
+
+};
+
 
 async function signUp(e) {
   // console.log("signup");
@@ -45,9 +55,9 @@ async function signUp(e) {
 
     const userRef = doc(db, "users", uid);
     const userDB = await setDoc(userRef, userObj);
-    console.log("userDB" , userDB);
+    console.log("userDB", userDB);
     
-    window.location.assign("/")
+    window.location.replace("./index.html")
 
 
     
@@ -60,3 +70,4 @@ async function signUp(e) {
 }
 
 window.signUp = signUp;
+window.authCheck = authCheck;

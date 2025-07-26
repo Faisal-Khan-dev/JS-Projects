@@ -8,12 +8,13 @@
 }
 
 body {
-  background-color: #9ab0d6;
+  background-color: #EEB808;
   height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
 }
+
 
 .main-container {
   /* border: 1px solid red; */
@@ -64,16 +65,16 @@ h2 {
   width: 100%;
   margin-top: 50px;
   padding: 8px;
-  font-size: 16px;
+  font-size: 18px;
   color: #fff;
   border: none;
-  background-color: #5e80b5;
+  background-color: #DD2C00;
   transition: 0.3s ease;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .btn:hover {
-  color: #5e80b5;
+  color: black;
   background-color: #fff;
   cursor: pointer;
 }
@@ -88,3 +89,10 @@ h2 {
   color: #fff;
   text-decoration: none;
 }
+
+.eye{
+    cursor: pointer;
+}
+
+
+

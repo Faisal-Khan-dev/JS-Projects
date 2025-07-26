@@ -1,6 +1,6 @@
 // Import the functions you need from the SDKs you need
 import { initializeApp } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-app.js";
-import { getFirestore, collection, addDoc, getDocs,doc,setDoc, deleteDoc, updateDoc } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-firestore.js";
+import { getFirestore, collection, addDoc, getDocs,doc,setDoc,getDoc, deleteDoc, updateDoc, query, where } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-firestore.js";
 import { getAuth ,signInWithEmailAndPassword, createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-auth.js";
 
   // TODO: Add SDKs for Firebase products that you want to use
@@ -21,4 +21,4 @@ const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
 const auth = getAuth();
 
-export{ app, db, auth,signInWithEmailAndPassword, createUserWithEmailAndPassword, collection, addDoc, getDocs,doc,setDoc, deleteDoc, updateDoc }
+export{ app, db, auth,signInWithEmailAndPassword, createUserWithEmailAndPassword, collection,getDoc, addDoc, getDocs,doc,setDoc, deleteDoc, updateDoc, query, where}

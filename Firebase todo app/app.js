@@ -15,6 +15,16 @@ window.showPass = function (icon) {
 }
 };
 
+const authCheck = () => {
+  console.log("authCheck");
+  const uid = localStorage.getItem("uid");
+  console.log("uid", uid);
+  if(uid){
+    // window.location.replace("./dashboard.html")
+  }
+
+};
+
 async function login() {
   
    // console.log("signup");
@@ -27,8 +37,10 @@ async function login() {
     
     const userLogin = await signInWithEmailAndPassword(auth, email, password)
     console.log(userLogin);
+
+    localStorage.setItem("uid" , userLogin.user.uid)
     
-    window.location.assign("./todo.html")
+    window.location.replace("./todo.html")
   
     
     
@@ -46,3 +58,4 @@ async function login() {
 
 
 window.login = login;
+window.authCheck = authCheck;

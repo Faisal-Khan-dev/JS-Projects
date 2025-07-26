@@ -13,7 +13,7 @@
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body onload="authCheck()">
     <div class="main-container">
       <h2>Login</h2>
       <form onsubmit="return false" class="form-container">
@@ -27,7 +27,7 @@
             type="password"
             id="password"
             placeholder="Password" /><br /><br />
-          <i class="fa-solid fa-eye" onclick="showPass(this)"></i
+          <i class="fa-solid fa-eye eye" onclick="showPass(this)"></i
         ></label>
           </form>
       <button onclick="login()" class="btn">Login</button>
